@@ -1,0 +1,203 @@
+[
+    {
+        "classes": [
+            {
+                "className": "MultiPlayer",
+                "qualifiedClassName": "MultiPlayer",
+                "object": true,
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ],
+                "classInfos": [
+                    {
+                        "name": "QML.Element",
+                        "value": "auto"
+                    }
+                ],
+                "signals": [
+                    {
+                        "access": "public",
+                        "name": "outputListChanged",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "playlistChanged",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "outputAdded",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "noOutput",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "musicChanged",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "playingSignal",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "pauseSignal",
+                        "arguments": [],
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "name": "scanPlaylistName",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "getPlaylistName",
+                        "arguments": [],
+                        "returnType": "list"
+                    },
+                    {
+                        "access": "public",
+                        "name": "inUserOutput",
+                        "arguments": [],
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "name": "addUserOutput",
+                        "arguments": [
+                            {
+                                "name": "a1",
+                                "type": "QString"
+                            }
+                        ],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "removeUserOutput",
+                        "arguments": [
+                            {
+                                "name": "a1",
+                                "type": "QString"
+                            }
+                        ],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "hasNoOutput",
+                        "arguments": [],
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "name": "scanOutputs",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "getOutputs",
+                        "arguments": [],
+                        "returnType": "list"
+                    },
+                    {
+                        "access": "public",
+                        "name": "setOutput",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "hasMusicInPlaylist",
+                        "arguments": [],
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "name": "changeMusicByName",
+                        "arguments": [
+                            {
+                                "name": "a1",
+                                "type": "QString"
+                            }
+                        ],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "next",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "prev",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "play",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "pause",
+                        "arguments": [],
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "name": "isPlaying",
+                        "arguments": [],
+                        "returnType": "bool"
+                    },
+                    {
+                        "access": "public",
+                        "name": "getNameMusic",
+                        "arguments": [],
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "name": "openFileDialog",
+                        "arguments": [],
+                        "returnType": "void"
+                    }
+                ]
+            }
+        ],
+        "outputRevision": 68,
+        "QML_IMPORT_NAME": "Player",
+        "QML_IMPORT_MAJOR_VERSION": 1,
+        "QML_IMPORT_MINOR_VERSION": 0,
+        "QT_MODULES": [
+            "QtCore",
+            "QtMultimedia",
+            "QtQml",
+            "QtWidgets"
+        ],
+        "inputFile": "C:/Users/CongBinh/Desktop/QtProject/TMW/MultiPlayer.py"
+    }
+]

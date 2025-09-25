@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>Asset/next.png</file>
+        <file>Asset/Play.png</file>
+        <file>Asset/prev.png</file>
+        <file>Asset/addPlaylist.png</file>
+        <file>Asset/Pause.png</file>
+        <file>Asset/logo.png</file>
+        <file>Asset/logo2.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,13 @@
+{
+    "files": [
+        "ModelObject.py",
+        "MultiPlayer.py",
+        "MyButton.qml",
+        "Onglet.qml",
+        "ScrollingText.qml",
+        "main.py",
+        "main.qml",
+        "rc_resources.py",
+        "resources.qrc"
+    ]
+}
